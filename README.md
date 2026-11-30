@@ -8,6 +8,11 @@ configurador d'acabats, panell a l'escriptori i connexió pròpia a l'iShowi Hub
 |---|---|---|
 | Aixovall Residencial | `promocions/aixovall-residencial` | `/aixovall-residencial/` (ca), `/aixovall-residencial/es/`, `/fr/`, `/en/` |
 
+## Portada (`portal.php`)
+- `/` (català), `/es/`, `/fr/`, `/en/`: vídeo de fons (intro d'Aixovall), selector de promocions amb l'estil de pisonuevosabadell.com i galeria d'imatges amb visor. Imatges a `assets/portal/`.
+- Promocions de la portada: `ona_portal_promos()`. `'soon' => true` = targeta «Pròximament» sense enllaç.
+- **30 nov 2026: comercialització d'Aixovall aturada** (`ONA_AIXOVALL_PAUSAT` a `obranovaandorra.php`). La targeta surt com a «Pròximament» i `/aixovall-residencial/...` (showroom, configurador, tours) redirigeix (302) a la portada en el mateix idioma; els administradors la segueixen veient. Per reprendre-la: `false` i desplegar.
+
 ## Desplegament
 - Hostinger clona aquest repositori a `wp-content/plugins/obranovaandorra` (Git del hosting). Cada desplegament fa *pull* de la branca.
 - Branca `main` = producció. Les proves es fan en una branca a part abans de fusionar.
